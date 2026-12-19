@@ -46,8 +46,8 @@ https://github-readme-stylist.vercel.app/
   `--'   `--'                                                                ((
                                                                              \)
 
-┌ Activity ───────────────────────────────────────────────── ┐  ┌ Stats ───── ┐
-│ Create PatrickBarreira0/pucsp-ai-llm-calculadora-projeto09 │  │ Commits 438 │
-└────────────────────────────────────────────────────────────┘  └─────────────┘
+┌ Stats ───── ┐
+│ Commits 438 │
+└─────────────┘
 ```
 <!-- END_SECTION:style -->
